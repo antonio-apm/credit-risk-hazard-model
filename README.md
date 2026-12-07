@@ -10,7 +10,7 @@
 - This project builds an early-warning probability of default (PD) model that predicts whether a mortgage will default in the next month using information available in the current month. We define "default" as the event of a loan having 3+ missed payments.
 - The model is trained on loan-month panel data that is comprised of loan origination characteristics, monthly loan performance, and monthly macroeconomic variables.
 - The model is state-dependent in the sense that one of the predictors is the current delinquency state (number of missed payments).
-- - The conditional distribution of the next-month default indicator is given by
+- The conditional distribution of the next-month default indicator is given by
 
   $$
   Y_{i,t+1} \mid \mathcal{F}_{it} \sim \text{Bernoulli}(\pi_{it})
