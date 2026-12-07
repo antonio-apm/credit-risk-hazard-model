@@ -34,7 +34,7 @@ Y_{i,t+1} \mid F_{it} \sim \text{Bernoulli}(\pi_{it})
     - 300,000 loans (cohort of 100,000 loans for each vintage)
   
 <p align="center">
-  <img src="figures/panel-data-sample-diagram_cropped.jpg" width="650">
+  <img src="figures/panel-data-cropped.png" width="650">
   <br>
   <sub><i>Panel structure by origination vintage and time-based train/test split.</i></sub>
 </p>
