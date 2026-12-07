@@ -21,7 +21,7 @@ Y_{i,t+1} \mid F_{it} \sim \text{Bernoulli}(\pi_{it})
 ```
   where $\text{logit}(p) = \ln\left(\frac{p}{1-p}\right)$.
 - This is designed for applications in credit portfolio monitoring (e.g. flag loans with rising risk) and account management (e.g. offer deals to stable borrowers), not for modeling "ever-default" from origination.
-- *Note:* additional summary points about the data and methodology are provided at the end of this README document.
+- *Note:* More details in the full report and at the bottom of this README page.
 
 ## Data
 - **Freddie Mac Single-Family Loan-Level Dataset (SFLLD)**: vintages **2013, 2016, 2020**
